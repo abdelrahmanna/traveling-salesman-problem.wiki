@@ -1,6 +1,7 @@
 Welcome to the travelling-salesman-problem wiki!
 # What is Traveling Salesman Problem?
-imagine that a salesman needs to deliver some products to 10 cities including the one that one that he is in, but as you must know today he and his wife are celebrating their anniversary and he wants to spend as much time as possible with her so he needs to take the roads that will save him time he looked into a map to decide which roads to take and the problem is how can he determine the tour that will take minimal time to pass which we call the optimal tour.
+Suppose that a salesman wants to take a tour between 10 cities and to sell some products and then return home by the end of the day.
+But he wants to achieve the maximum profit he can possibly get so the problem is if you know that all the roads directly lead from one city to another each road will coast the salesman some money to travel through it, how to choose the set of roads with minimal coast and ends with the salesman at home (the city he started with).      
 ## An abstract description to the problem.
 The reader need to be familiar with the following definitions: 
 
@@ -16,7 +17,7 @@ The reader need to be familiar with the following definitions:
 
 * **Hamiltonian Cycle:** Is a cycle in which each vertex is visited once except the first one.
 
-so what we need to do to help the salesman is to consider each city as a node and the roads between them to be the edges and the time it takes to pass a road will be the weight of its corresponding edge so we will have a weighted directed graph and the problem is how to find the Hamiltonian cycle that have the minimum sum of edge weights(optimal Hamiltonian cycle).  
+So what we need to do to help the salesman is to consider each city as a node and the roads between them to be the edges and the coast it takes to pass through a road will be the weight of its corresponding edge so we will have a weighted directed graph and the problem is how to find the Hamiltonian cycle that have the minimum sum of edge weights(optimal Hamiltonian cycle).  
 # A Dynamic Programing Approach To Solve The Problem 
 _content not added yet_
 
