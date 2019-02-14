@@ -19,6 +19,8 @@ The reader need to be familiar with the following definitions:
 so what we need to do to help the salesman is to consider each city as a node and the roads between them to be the edges and the time it takes to pass a road will be the weight of its corresponding edge so we will have a weighted directed graph and the problem is how to find the Hamiltonian cycle that have the minimum sum of edge weights(optimal Hamiltonian cycle).  
 # A Dynamic Programing Approach To Solve The Problem 
 _content not added yet_
+
+
 [v]: http://chart.apis.google.com/chart?cht=tx&chl=V 
 [e]: http://chart.apis.google.com/chart?cht=tx&chl=E
 [g]: http://chart.apis.google.com/chart?cht=tx&chl=G
